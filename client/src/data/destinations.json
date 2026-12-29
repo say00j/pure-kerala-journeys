@@ -1,0 +1,162 @@
+[
+  {
+    "slug": "alleppey",
+    "name": "Alleppey (Alappuzha)",
+    "country": "Kerala, India",
+    "region": "Central Kerala",
+    "tagline": "Houseboats, paddy bunds and narrow Kuttanad canals",
+    "description": "Alleppey sits roughly 90 minutes south of Kochi. Its network of lagoons and canals connects below-sea-level rice paddies, coir workshops and quiet village docks where houseboats tie up at dusk.",
+    "bestTime": "September to March",
+    "idealFor": "Couples, families, slow weekends",
+    "highlights": [
+      "Overnight cruise on a private wooden houseboat",
+      "Early-morning shikara ride in Kuttanad",
+      "Alappuzha Lighthouse and Marari Beach",
+      "Fresh karimeen pollichathu lunch by the canal"
+    ],
+    "image": {
+      "url": "/images/destinations/alleppey.jpg",
+      "alt": "Wooden houseboat moving along palm-lined backwaters in Alleppey, Kerala"
+    }
+  },
+  {
+    "slug": "munnar",
+    "name": "Munnar",
+    "country": "Kerala, India",
+    "region": "High Ranges",
+    "tagline": "Cool mountain air and working tea estates",
+    "description": "About 3.5 to 4 hours uphill from Kochi at 1,600 metres, Munnar is covered in old tea estates, shola forest and winding ridge roads. Mornings are crisp enough for a light jacket even in summer.",
+    "bestTime": "September to May",
+    "idealFor": "Couples, hikers, photographers",
+    "highlights": [
+      "Estate walk and tea tasting at a working factory",
+      "Eravikulam National Park and Nilgiri tahr spotting",
+      "Sunrise ridge drive to Kolukkumalai",
+      "Mattupetty Dam, Top Station and Kundala Lake"
+    ],
+    "image": {
+      "url": "/images/destinations/munnar.jpg",
+      "alt": "Green tea plantations across hills and morning mist in Munnar, Kerala"
+    }
+  },
+  {
+    "slug": "kochi",
+    "name": "Fort Kochi",
+    "country": "Kerala, India",
+    "region": "Central Kerala",
+    "tagline": "Old harbour lanes, spice warehouses and fishing nets",
+    "description": "Built around one of India's oldest trading harbours, Fort Kochi combines Portuguese and Dutch lanes, Jew Town antique shops and pepper godowns with small galleries, fish markets and evening Kathakali stages.",
+    "bestTime": "October to March",
+    "idealFor": "History, food lovers, short breaks",
+    "highlights": [
+      "Chinese fishing nets lowered at low tide",
+      "Jew Town lanes and Paradesi Synagogue",
+      "Evening Kathakali makeup and stage show",
+      "Appam, stew and cafe stops across Fort Kochi"
+    ],
+    "image": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Kochi%2C_Chinese_fishing_nets%2C_Kerala%2C_India.jpg",
+      "alt": "Chinese fishing nets along the Fort Kochi waterfront in Kerala"
+    }
+  },
+  {
+    "slug": "thekkady",
+    "name": "Thekkady & Periyar",
+    "country": "Kerala, India",
+    "region": "High Ranges",
+    "tagline": "Cardamom hills, spice farms and Periyar Lake",
+    "description": "Set beside the Periyar Tiger Reserve in the Cardamom Hills, Thekkady is an easy stop between Munnar and Alleppey. Days revolve around early lake cruises, pepper and cardamom farms and forest walks with local guides.",
+    "bestTime": "September to April",
+    "idealFor": "Wildlife, families, eco-stays",
+    "highlights": [
+      "Morning boat ride on Periyar Lake",
+      "Walking tour of a family pepper and cardamom farm",
+      "Guided forest trail and bamboo rafting",
+      "Evening Kalaripayattu martial arts show"
+    ],
+    "image": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Thekkady%2C_Periyar_Lake.JPG",
+      "alt": "Periyar Lake surrounded by forested hills in Thekkady, Kerala"
+    }
+  },
+  {
+    "slug": "wayanad",
+    "name": "Wayanad",
+    "country": "Kerala, India",
+    "region": "North Malabar",
+    "tagline": "Rainforest hills, rock carvings and waterfalls",
+    "description": "Two hours inland from Kozhikode up the Thamarassery Ghat, Wayanad swaps busy towns for forest lodges, coffee plots, prehistoric caves and steep waterfalls that run strongest after monsoon.",
+    "bestTime": "October to May",
+    "idealFor": "Hikers, families, road trips",
+    "highlights": [
+      "Prehistoric carvings inside Edakkal Caves",
+      "Banasura Sagar Dam and Chembra ridge views",
+      "Soochipara and Meenmutty waterfalls",
+      "Bamboo craft workshop at Uravu village"
+    ],
+    "image": {
+      "url": "/images/destinations/wayanad.jpg",
+      "alt": "Rainforest hills and waterfalls in Wayanad, Kerala"
+    }
+  },
+  {
+    "slug": "varkala-kovalam",
+    "name": "Varkala & Kovalam",
+    "country": "Kerala, India",
+    "region": "South Kerala",
+    "tagline": "Red cliffs, lighthouse coves and southern beaches",
+    "description": "Reached easily from Thiruvananthapuram airport, South Kerala pairs Varkala's long red cliff path with Kovalam's sheltered bays, simple seafood grills and well-run coastal Ayurveda clinics.",
+    "bestTime": "October to March",
+    "idealFor": "Beach breaks, wellness, couples",
+    "highlights": [
+      "Evening walk along Varkala North Cliff",
+      "Kovalam Lighthouse Beach and Hawa Cove",
+      "Morning yoga and traditional abhyanga massage",
+      "Mangrove kayaking at Poovar and Kappil"
+    ],
+    "image": {
+      "url": "/images/destinations/varkala-kovalam.jpg",
+      "alt": "Red laterite cliffs with coconut palms above the beach at Varkala, Kerala"
+    }
+  },
+  {
+    "slug": "kumarakom",
+    "name": "Kumarakom",
+    "country": "Kerala, India",
+    "region": "Central Kerala",
+    "tagline": "Quiet Vembanad shore, birdlife and Ayurveda",
+    "description": "On the quieter eastern bank of Vembanad Lake, Kumarakom suits guests who prefer staying put over packing every two days. Expect early walks in the bird sanctuary, canoe rides and doctor-led Ayurvedic weeks.",
+    "bestTime": "November to March",
+    "idealFor": "Wellness, birders, quiet stays",
+    "highlights": [
+      "Early-morning walk in Kumarakom Bird Sanctuary",
+      "Country-boat ride on Vembanad Lake",
+      "Doctor-supervised Ayurvedic treatment plans",
+      "Village cycle loop past paddies and toddy palms"
+    ],
+    "image": {
+      "url": "/images/destinations/kumarakom.jpg",
+      "alt": "Wooden country canoe on Vembanad Lake in Kumarakom, Kerala"
+    }
+  },
+  {
+    "slug": "bekal",
+    "name": "Bekal & Kasaragod",
+    "country": "Kerala, India",
+    "region": "North Malabar",
+    "tagline": "Sea-facing laterite fort, empty sands and Theyyam",
+    "description": "Far north near the Karnataka border, Bekal gets a fraction of the crowds found further south. The 17th-century fort drops straight into the Arabian Sea, Valiyaparamba's backwaters stay quiet all week, and winter brings temple Theyyam nights.",
+    "bestTime": "October to March",
+    "idealFor": "Offbeat routes, heritage, photography",
+    "highlights": [
+      "Late afternoon walk on Bekal Fort ramparts",
+      "Day boat on Valiyaparamba backwaters",
+      "Seasonal Theyyam temple performances",
+      "Handloom visits and quiet northern beaches"
+    ],
+    "image": {
+      "url": "/images/destinations/bekal.jpg",
+      "alt": "Laterite walls of Bekal Fort above the Arabian Sea in Kasaragod, Kerala"
+    }
+  }
+]

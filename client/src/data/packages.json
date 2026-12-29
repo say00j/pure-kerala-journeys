@@ -1,0 +1,307 @@
+[
+  {
+    "slug": "classic-kerala-backwaters-and-hills",
+    "title": "Classic Kerala Backwaters & Tea Hills",
+    "destinationSlug": "alleppey",
+    "categories": ["Backwaters", "Hill Stations", "Family", "Honeymoon", "Culture"],
+    "priceInr": 29800,
+    "durationDays": 6,
+    "featured": true,
+    "startInDays": 10,
+    "everyDays": 21,
+    "departureCount": 6,
+    "groupSize": "Up to 12 guests",
+    "difficulty": "Easy",
+    "summary": "Fort Kochi, Munnar tea estates, Thekkady spice farms and an overnight Alleppey houseboat.",
+    "description": "Our main six-day loop covers the coast, hills and backwaters without long back-to-back drives. Start in Fort Kochi, climb to Munnar for two nights, stop for pepper and lake safaris in Thekkady, and finish with a private wooden houseboat night in Alleppey.",
+    "highlights": [
+      "Private wooden houseboat overnight with all meals",
+      "Guided tea estate walk and tasting in Munnar",
+      "Working cardamom and pepper farm tour in Thekkady",
+      "Evening Kathakali performance in Fort Kochi"
+    ],
+    "itinerary": [
+      { "dayLabel": "Day 1", "title": "Arrive in Fort Kochi", "description": "Airport pickup and check-in to a small heritage hotel. Walk past the Chinese fishing nets and spice lanes before dinner." },
+      { "dayLabel": "Days 2-3", "title": "Munnar Tea Hills", "description": "3.5-hour drive uphill past Cheeyappara Falls. Estate walk, Eravikulam National Park viewpoints and cool evenings." },
+      { "dayLabel": "Day 4", "title": "Thekkady Spice Country", "description": "Tour a family cardamom and pepper farm, optional Periyar Lake boat ride, and an evening Kalaripayattu show." },
+      { "dayLabel": "Day 5", "title": "Alleppey Private Houseboat", "description": "Board your houseboat at noon. Cruise past paddy fields and village docks before anchoring for freshly cooked Kerala dinner." },
+      { "dayLabel": "Day 6", "title": "Departure from Kochi", "description": "Breakfast on the water and private transfer to Kochi airport or Ernakulam station." }
+    ],
+    "extraInclusions": ["Private AC houseboat with cook and all meals", "Kathakali show ticket"],
+    "gallerySlugs": ["alleppey", "munnar", "kochi"]
+  },
+  {
+    "slug": "alleppey-houseboat-escape",
+    "title": "Alleppey Private Houseboat Escape",
+    "destinationSlug": "alleppey",
+    "categories": ["Backwaters", "Honeymoon", "Family"],
+    "priceInr": 16500,
+    "durationDays": 3,
+    "featured": true,
+    "startInDays": 7,
+    "everyDays": 14,
+    "departureCount": 6,
+    "groupSize": "Private or up to 8 guests",
+    "difficulty": "Easy",
+    "summary": "A three-day break with a private houseboat night, Kuttanad canoeing and Marari Beach.",
+    "description": "Short and simple if you are flying into Kochi for a long weekend. Spend one night on a private houseboat and the second near quiet Marari Beach, with an early shikara ride through canals too narrow for big boats.",
+    "highlights": [
+      "Private one-bedroom or family houseboat stay",
+      "Morning country-canoe ride in Kuttanad canals",
+      "Karimeen pollichathu lunch cooked on board",
+      "Late afternoon walk on Marari Beach"
+    ],
+    "itinerary": [
+      { "dayLabel": "Day 1", "title": "Board Your Houseboat in Alleppey", "description": "Fresh tender coconut on boarding, afternoon cruise along Kuttanad paddy bunds and dinner anchored in a quiet stretch." },
+      { "dayLabel": "Day 2", "title": "Canoe Trails & Marari Coast", "description": "Morning shikara ride through smaller village canals, then a 30-minute drive to a stay near Marari Beach." },
+      { "dayLabel": "Day 3", "title": "Departure", "description": "Breakfast by the beach and drop-off at Alleppey station or Kochi airport." }
+    ],
+    "extraInclusions": ["Private houseboat with all meals", "Morning shikara canal cruise"],
+    "gallerySlugs": ["alleppey", "kumarakom", "varkala-kovalam"]
+  },
+  {
+    "slug": "munnar-tea-estate-retreat",
+    "title": "Munnar Tea Estate Retreat",
+    "destinationSlug": "munnar",
+    "categories": ["Hill Stations", "Honeymoon", "Family"],
+    "priceInr": 19400,
+    "durationDays": 4,
+    "featured": true,
+    "startInDays": 12,
+    "everyDays": 21,
+    "departureCount": 6,
+    "groupSize": "Up to 12 guests",
+    "difficulty": "Easy",
+    "summary": "Four cool days in the tea hills with Kolukkumalai sunrise, Eravikulam and a factory tasting.",
+    "description": "Trade the coastal humidity for 1,600-metre ridge air. Stay inside or beside working tea gardens, learn how orthodox tea is rolled and dried, and take an early jeep up to Kolukkumalai above the valley clouds.",
+    "highlights": [
+      "Kolukkumalai jeep sunrise above the cloud line",
+      "Tea museum and single-estate tasting session",
+      "Eravikulam National Park Nilgiri tahr trail",
+      "Home-style Kerala pepper chicken or sadya dinner"
+    ],
+    "itinerary": [
+      { "dayLabel": "Day 1", "title": "Kochi to Munnar", "description": "Drive into the hills with waterfall and tea-stall stops along the way. Evening free at your hill stay." },
+      { "dayLabel": "Day 2", "title": "Tea Trails & Eravikulam", "description": "Morning walk at Eravikulam, afternoon tea factory tasting and sunset at Pothamedu viewpoint." },
+      { "dayLabel": "Day 3", "title": "Kolukkumalai Sunrise & Dams", "description": "Early jeep drive up the ridge for sunrise, followed by Mattupetty Dam and Kundala Lake." },
+      { "dayLabel": "Day 4", "title": "Return to Kochi", "description": "Filter coffee on the verandah before the downhill drive back to Kochi." }
+    ],
+    "extraInclusions": ["Kolukkumalai sunrise jeep excursion", "Tea tasting experience"],
+    "gallerySlugs": ["munnar", "thekkady", "wayanad"]
+  },
+  {
+    "slug": "wayanad-rainforest-trail",
+    "title": "Wayanad Rainforest & Waterfall Trail",
+    "destinationSlug": "wayanad",
+    "categories": ["Hill Stations", "Adventure", "Wildlife", "Family"],
+    "priceInr": 24500,
+    "durationDays": 5,
+    "featured": true,
+    "startInDays": 15,
+    "everyDays": 28,
+    "departureCount": 6,
+    "groupSize": "Up to 10 guests",
+    "difficulty": "Moderate",
+    "summary": "Cloud forests, Edakkal prehistoric caves, Banasura Sagar islands and Soochipara Falls.",
+    "description": "See Kerala's northern hill district at a steady outdoor pace. Stay near Kalpetta and Sulthan Bathery, pairing short climbs and waterfall walks with Uravu bamboo artisans and Malabar home cooking.",
+    "highlights": [
+      "Guided hike to Edakkal Cave rock carvings",
+      "Soochipara waterfall walk and forest trail",
+      "Banasura Sagar Dam island boat ride",
+      "Bamboo craft and coffee roasting stop"
+    ],
+    "itinerary": [
+      { "dayLabel": "Day 1", "title": "Arrive in Wayanad", "description": "Drive up the Thamarassery Ghat hairpins from Kozhikode and check in to a forest-edge lodge." },
+      { "dayLabel": "Day 2", "title": "Edakkal Caves & Spice Farms", "description": "Morning climb to the prehistoric rock carvings, followed by lunch at a pepper-vine plantation." },
+      { "dayLabel": "Day 3", "title": "Soochipara & 900 Kandi", "description": "Rainforest walk to Soochipara Falls and clear ridge views across the valley." },
+      { "dayLabel": "Day 4", "title": "Banasura Dam & Uravu Village", "description": "Morning boat ride past green dam islands and an afternoon visit to bamboo weavers at Uravu." },
+      { "dayLabel": "Day 5", "title": "Departure via Kozhikode", "description": "Early breakfast and transfer down to Kozhikode airport or rail station." }
+    ],
+    "extraInclusions": ["Edakkal Cave entry and local naturalist", "Uravu craft workshop visit"],
+    "gallerySlugs": ["wayanad", "bekal", "thekkady"]
+  },
+  {
+    "slug": "periyar-wildlife-and-spice-circuit",
+    "title": "Periyar Wildlife & Spice Garden Circuit",
+    "destinationSlug": "thekkady",
+    "categories": ["Wildlife", "Culture", "Family", "Adventure"],
+    "priceInr": 21200,
+    "durationDays": 4,
+    "featured": false,
+    "startInDays": 18,
+    "everyDays": 28,
+    "departureCount": 6,
+    "groupSize": "Up to 10 guests",
+    "difficulty": "Easy",
+    "summary": "Periyar Lake boat safaris, cardamom estates, guided forest walks and Kalaripayattu.",
+    "description": "Built for families and wildlife watchers who prefer early starts over long bus rides. Combines Periyar Tiger Reserve boat outings and tracker-led walks with spice farms in Kumily.",
+    "highlights": [
+      "Early-morning boat ride on Periyar Lake",
+      "Guided spice garden walk and lunch",
+      "Forest trail with local reserve trackers",
+      "Evening Kalaripayattu performance"
+    ],
+    "itinerary": [
+      { "dayLabel": "Day 1", "title": "Arrive in Thekkady", "description": "Check in near Kumily and walk through the town's small spice shops." },
+      { "dayLabel": "Day 2", "title": "Periyar Lake & Forest Trail", "description": "Morning boat ride watching the banks for elephants and sambar deer; evening Kalaripayattu show." },
+      { "dayLabel": "Day 3", "title": "Spice Farms & Bamboo Rafting", "description": "Walk through cardamom and vanilla vines, with an optional gentle lake bamboo raft ride." },
+      { "dayLabel": "Day 4", "title": "Departure", "description": "Breakfast and drive back to Kochi or Madurai airport." }
+    ],
+    "extraInclusions": ["Periyar Lake boat tickets", "Kalaripayattu show entry"],
+    "gallerySlugs": ["thekkady", "munnar", "alleppey"]
+  },
+  {
+    "slug": "fort-kochi-heritage-food-walk",
+    "title": "Fort Kochi Heritage, Art & Food Walk",
+    "destinationSlug": "kochi",
+    "categories": ["Heritage", "Culture", "Family"],
+    "priceInr": 14800,
+    "durationDays": 3,
+    "featured": false,
+    "startInDays": 5,
+    "everyDays": 14,
+    "departureCount": 6,
+    "groupSize": "Up to 12 guests",
+    "difficulty": "Easy",
+    "summary": "Three days of colonial lanes, spice godowns, harbour boats and coastal Kerala food.",
+    "description": "Works well as a weekend trip or a relaxed start before heading inland. Walk Fort Kochi and Mattancherry with a local historian, try appam and fish moilee at courtyard homes, and visit small neighbourhood galleries.",
+    "highlights": [
+      "Historian-led Fort Kochi and Mattancherry walk",
+      "Malabar and Syrian-Christian tasting trail",
+      "Evening harbour boat past Bolgatty Island",
+      "Kathakali makeup session and stage performance"
+    ],
+    "itinerary": [
+      { "dayLabel": "Day 1", "title": "Old Fort Kochi & Fishing Nets", "description": "Check in to a restored bungalow, walk Princess Street and watch the fishing nets lower toward sunset." },
+      { "dayLabel": "Day 2", "title": "Mattancherry, Food Trail & Kathakali", "description": "Visit Dutch Palace, Jew Town and pepper warehouses. Evening food trail and Kathakali performance." },
+      { "dayLabel": "Day 3", "title": "Harbour Morning & Departure", "description": "Optional gallery visit and short airport transfer." }
+    ],
+    "extraInclusions": ["Guided local food trail", "Sunset harbour boat ride"],
+    "gallerySlugs": ["kochi", "alleppey", "kumarakom"]
+  },
+  {
+    "slug": "kovalam-varkala-coastal-holiday",
+    "title": "Kovalam & Varkala Cliff-to-Coast Holiday",
+    "destinationSlug": "varkala-kovalam",
+    "categories": ["Beaches", "Honeymoon", "Ayurveda"],
+    "priceInr": 23900,
+    "durationDays": 5,
+    "featured": true,
+    "startInDays": 9,
+    "everyDays": 21,
+    "departureCount": 6,
+    "groupSize": "Up to 12 guests",
+    "difficulty": "Easy",
+    "summary": "Five days linking Varkala's red cliff cafes, Kovalam's bays and Poovar mangroves.",
+    "description": "Follow Kerala's southern coast starting 90 minutes north of Trivandrum. Split your time between Varkala's cliffside promenade and Kovalam's calmer swimming coves, with one Ayurvedic massage and a Poovar mangrove boat included.",
+    "highlights": [
+      "Cliffside boutique stay above the Arabian Sea",
+      "Morning mangrove boat ride at Poovar estuary",
+      "Traditional abhyanga Ayurvedic oil massage",
+      "Evening walk to Kovalam Lighthouse Beach"
+    ],
+    "itinerary": [
+      { "dayLabel": "Day 1", "title": "Arrive at Varkala Cliff", "description": "Transfer from Trivandrum airport to Varkala. Walk the cliff path at sunset." },
+      { "dayLabel": "Day 2", "title": "Beach, Kappil Lake & Yoga", "description": "Optional morning yoga, quiet afternoon at Kappil where backwaters meet the sea, and fresh grill dinner." },
+      { "dayLabel": "Day 3", "title": "Drive to Kovalam via Trivandrum", "description": "Stop at Padmanabhaswamy Temple exterior and Napier Museum before checking in near Kovalam beach." },
+      { "dayLabel": "Day 4", "title": "Poovar Estuary & Ayurveda", "description": "Morning boat through shaded mangrove channels, followed by a 60-minute abhyanga session." },
+      { "dayLabel": "Day 5", "title": "Departure from Trivandrum", "description": "Breakfast by the sea and a 35-minute transfer to Trivandrum airport." }
+    ],
+    "extraInclusions": ["One traditional Ayurvedic abhyanga session", "Poovar mangrove boat ride"],
+    "gallerySlugs": ["varkala-kovalam", "alleppey", "bekal"]
+  },
+  {
+    "slug": "kumarakom-ayurveda-lagoon-stay",
+    "title": "Kumarakom Ayurveda & Lagoon Stay",
+    "destinationSlug": "kumarakom",
+    "categories": ["Ayurveda", "Backwaters", "Luxury", "Honeymoon"],
+    "priceInr": 44500,
+    "durationDays": 7,
+    "featured": true,
+    "startInDays": 14,
+    "everyDays": 28,
+    "departureCount": 6,
+    "groupSize": "Up to 8 guests",
+    "difficulty": "Easy",
+    "summary": "Seven quiet days on Vembanad Lake with daily doctor-led Ayurveda, yoga and canoeing.",
+    "description": "Stay put in one lakeside property on Vembanad instead of packing every morning. Each day includes a treatment prescribed by the resident Ayurvedic physician, simple Kerala meals, gentle yoga and an optional bird walk or canoe ride.",
+    "highlights": [
+      "Initial consultation with a licensed Ayurvedic doctor",
+      "Five daily prescribed Ayurvedic treatments",
+      "Morning walk in Kumarakom Bird Sanctuary",
+      "Private evening country-canoe ride on Vembanad Lake"
+    ],
+    "itinerary": [
+      { "dayLabel": "Day 1", "title": "Arrive in Kumarakom", "description": "Check in beside the lake and meet the resident Ayurvedic doctor to set your weekly plan." },
+      { "dayLabel": "Days 2-3", "title": "Yoga & Herbal Therapies", "description": "Morning yoga, daily herbal treatments and an optional village cycle loop along paddy bunds." },
+      { "dayLabel": "Day 4", "title": "Bird Sanctuary & Boat Evening", "description": "Early walk among herons and kingfishers, afternoon therapy and a quiet evening canoe ride." },
+      { "dayLabel": "Days 5-6", "title": "Rest & Custom Kerala Meals", "description": "Continue tailored treatments alongside light Kerala meals and a short kitchen demonstration." },
+      { "dayLabel": "Day 7", "title": "Closing Check & Departure", "description": "Wrap-up notes from your physician and private drop to Kochi airport." }
+    ],
+    "extraInclusions": ["Daily doctor-guided Ayurvedic treatments", "Morning yoga and wellness meals"],
+    "gallerySlugs": ["kumarakom", "alleppey", "varkala-kovalam"]
+  },
+  {
+    "slug": "malabar-forts-and-theyyam-trail",
+    "title": "North Malabar Forts & Theyyam Trail",
+    "destinationSlug": "bekal",
+    "categories": ["Heritage", "Culture", "Beaches", "Adventure"],
+    "priceInr": 27600,
+    "durationDays": 5,
+    "featured": false,
+    "startInDays": 20,
+    "everyDays": 28,
+    "departureCount": 6,
+    "groupSize": "Up to 10 guests",
+    "difficulty": "Easy",
+    "summary": "Uncrowded northern Kerala: Bekal sea fort, Valiyaparamba backwaters and Theyyam season.",
+    "description": "Head up to Kannur and Kasaragod for a quieter side of Kerala. Walk the sea-facing ramparts of Bekal Fort, spend a full day floating past Valiyaparamba islands, and visit local handloom pits and winter Theyyam shrines.",
+    "highlights": [
+      "Late afternoon walk along Bekal Fort ramparts",
+      "Day houseboat on quiet Valiyaparamba backwaters",
+      "Seasonal Theyyam temple viewing with a local guide",
+      "Home-cooked Moplah and North Malabar coastal dinner"
+    ],
+    "itinerary": [
+      { "dayLabel": "Day 1", "title": "Arrive in Bekal", "description": "Pickup from Kannur or Mangalore airport and check-in near Bekal Beach." },
+      { "dayLabel": "Day 2", "title": "Bekal Fort & Malabar Dinner", "description": "Explore Chandragiri and Bekal forts before dark, then sit down to a North Malabar seafood spread." },
+      { "dayLabel": "Day 3", "title": "Valiyaparamba Backwaters", "description": "Full-day boat past island hamlets, clam harvesters and coconut groves." },
+      { "dayLabel": "Day 4", "title": "Kannur Looms & Theyyam Evening", "description": "Visit family handloom weavers and attend a local Theyyam shrine ceremony when in season." },
+      { "dayLabel": "Day 5", "title": "Departure", "description": "Morning beach walk and transfer to Kannur or Mangalore airport." }
+    ],
+    "extraInclusions": ["Valiyaparamba day houseboat cruise", "Local guide for Theyyam and handloom visits"],
+    "gallerySlugs": ["bekal", "wayanad", "kochi"]
+  },
+  {
+    "slug": "ten-day-kerala-route",
+    "title": "Ten-Day Kerala Route: Kochi to Kovalam",
+    "destinationSlug": "munnar",
+    "categories": ["Backwaters", "Hill Stations", "Beaches", "Wildlife", "Heritage", "Luxury"],
+    "priceInr": 56800,
+    "durationDays": 10,
+    "featured": false,
+    "startInDays": 24,
+    "everyDays": 30,
+    "departureCount": 6,
+    "groupSize": "Up to 10 guests",
+    "difficulty": "Easy",
+    "summary": "Fort Kochi, Munnar, Thekkady, Alleppey, Varkala and Kovalam at a steady north-to-south pace.",
+    "description": "Our full ten-day loop for first-time visitors who want coast, hills, forest and backwaters on one trip without six-hour drives every day. Includes private car and driver, small boutique hotels and an overnight houseboat.",
+    "highlights": [
+      "Private houseboat night on Alleppey backwaters",
+      "Two nights among Munnar tea estates",
+      "Periyar Lake boat ride and spice walk",
+      "Cliffs and beaches at Varkala and Kovalam"
+    ],
+    "itinerary": [
+      { "dayLabel": "Days 1-2", "title": "Fort Kochi Heritage", "description": "Start in Fort Kochi with a spice-lane walk, fishing nets and an evening Kathakali show." },
+      { "dayLabel": "Days 3-4", "title": "Munnar Tea Highlands", "description": "Two nights in the hills with Eravikulam viewpoints and a tea factory tasting." },
+      { "dayLabel": "Days 5-6", "title": "Thekkady & Periyar", "description": "Cardamom farms, an early lake cruise and a Kalaripayattu show." },
+      { "dayLabel": "Day 7", "title": "Alleppey Houseboat", "description": "Private wooden houseboat cruise with all meals cooked on board." },
+      { "dayLabel": "Days 8-9", "title": "Varkala & Kovalam Coast", "description": "Cliff walks, optional Ayurvedic session and two quiet nights by the sea." },
+      { "dayLabel": "Day 10", "title": "Departure from Trivandrum", "description": "Breakfast by the beach and private transfer to Trivandrum airport." }
+    ],
+    "extraInclusions": ["Private houseboat with all meals", "Periyar boat and Kathakali tickets", "One Ayurvedic massage"],
+    "gallerySlugs": ["munnar", "alleppey", "varkala-kovalam"]
+  }
+]
